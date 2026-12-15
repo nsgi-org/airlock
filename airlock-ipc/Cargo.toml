@@ -1,0 +1,16 @@
+[package]
+name = "airlock-ipc"
+version.workspace = true
+edition.workspace = true
+description = "The transport and messages airlock-shim and airlock-runner share"
+readme.workspace = true
+repository.workspace = true
+license.workspace = true
+publish = false
+
+[[test]]
+name = "sigpipe"
+harness = false
+
+[dependencies]
+libc = "0.2.191"
