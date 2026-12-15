@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["airlock-ipc"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+readme = "README.md"
+repository = "https://github.com/nsgi-org/airlock"
+license = "MIT"
